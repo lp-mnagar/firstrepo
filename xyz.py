@@ -1,5 +1,4 @@
 import random
-
 students = [
     "Mihir", "Rahul", "Anjali", "Sneha", "Kiran",
     "Amit", "Priya", "Rohit", "Neha", "Vikas"
