@@ -1,3 +1,5 @@
+# all errors fixed by me
+
 import random
 
 students = [
